@@ -1,5 +1,5 @@
 # Taller Conecta API
-
+Beltrán Silva Axel Andrés Fócil Torres Emiliano Mares Cardoza Dean Fernando Mendoza López Christian Eduardo
 ## Descripción del proyecto
 
 Taller Conecta es un sistema desarrollado para administrar la información de un taller mecánico. Permite gestionar clientes, vehículos, sucursales, citas y órdenes de servicio mediante una API conectada a Oracle Autonomous Database.
