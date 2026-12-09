@@ -1,0 +1,9 @@
+export { Cliente } from "./cliente.entity";
+export { Vehiculo } from "./vehiculo.entity";
+export { Sucursal } from "./sucursal.entity";
+export { Mecanico } from "./mecanico.entity";
+export { CatalogoServicio } from "./catalogo-servicio.entity";
+export { Cita } from "./cita.entity";
+export { OrdenServicio } from "./orden-servicio.entity";
+export { RefaccionInventario } from "./refaccion-inventario.entity";
+export { DetalleOrdenRefaccion } from "./detalle-orden-refaccion.entity";
